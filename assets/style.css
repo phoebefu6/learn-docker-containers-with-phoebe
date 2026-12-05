@@ -271,6 +271,7 @@ table.clean th {
 }
 table.clean td { padding: .7rem .6rem; border-bottom: .5px solid var(--hairline); vertical-align: top; line-height: 1.7; }
 table.clean td:first-child { font-weight: 600; }
+table.clean a { color: var(--indigo); font-weight: 600; text-decoration-color: var(--indigo-soft); text-underline-offset: 3px; }
 
 /* ---------- prompt boxes ---------- */
 .prompt-box{
