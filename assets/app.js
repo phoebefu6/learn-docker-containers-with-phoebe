@@ -888,7 +888,7 @@
     var note = el("p", "pp-note", ppCount(got2) === 0
       ? "Your passport is empty. Clear all three quiz questions in a session to stamp it. Stamps live in this browser only."
       : ppCount(got2) >= TOTAL_SESSIONS
-        ? "Six of six. You finished the whole course - every chart you make now has a job and tells the truth."
+        ? "Six of six. You finished the whole course. Pick one thing from it and use it this week."
         : ppCount(got2) + " of " + TOTAL_SESSIONS + " stamped. Stamps live in this browser only.");
     strip.parentNode.insertBefore(note, strip.nextSibling);
   }
