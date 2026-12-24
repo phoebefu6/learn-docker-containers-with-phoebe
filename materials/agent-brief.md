@@ -79,7 +79,7 @@ or drop a component to fit.
   PyPI wheel check) and let the reader decide by checking their own packages.
 - Fast-moving facts: image sizes, tags, Python versions, Docker Desktop terms: say "at the time of
   writing" (read 2026-11-16).
-- NEVER "draw" or "draws". No Chinese terms are needed.
+- Describe chance in plain words. No Chinese terms are needed.
 - NEVER a cross mark of any kind (✗ ✘ ✕ ❌ ×) anywhere, including figures and before/after panels:
   label states in words ("rebuilt", "cached", "leaks", "kept out"). A ✓ is fine in the coverage pills.
 - Titles, widget ids and class names must not collide with siblings. Do not reuse these titles:
